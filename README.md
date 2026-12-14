@@ -1,4 +1,7 @@
+<<<<<<< HEAD
+=======
 # EasyEDA_pro_CLI
+>>>>>>> 9344bc73b4b3c4ca9a90dc5429454b82847a69c1
 # EasyEDA Pro AI — Codex & MCP
 
 ![Platform](https://img.shields.io/badge/Platform-Windows%2011-blue)
